@@ -1,0 +1,1 @@
+rootProject.name = "docker-for-qa-study"
